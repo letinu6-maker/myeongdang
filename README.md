@@ -12,13 +12,19 @@
 
 ## 1. 설치
 
-Python 3.11~3.13 권장.
+**Python 3.14에서 실행을 확인했습니다.** Python 3.15는 아직 일부 패키지(pandas 등)가 설치되지 않으니 3.14를 쓰세요.
+설치된 파이썬 버전은 Windows에서 `py --list`로 확인할 수 있습니다.
 
 ```bash
-git clone <저장소 주소>
-cd <저장소 폴더>
-python -m venv .venv
+git clone https://github.com/letinu6-maker/myeongdang.git
+cd myeongdang
 ```
+
+가상환경 만들기:
+
+| Windows (PowerShell) | Mac |
+|---|---|
+| `py -3.14 -m venv .venv` | `python3.14 -m venv .venv` |
 
 가상환경 켜기:
 
